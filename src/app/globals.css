@@ -1,0 +1,153 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-rgb: 241, 244, 250;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: rgb(var(--background-rgb));
+}
+
+/*Fonts*/
+@font-face {
+    font-family: Quicksand;
+    src: url("/static/fonts/Quicksand-Bold.ttf");
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: Quicksand;
+    src: url("/static/fonts/Quicksand-SemiBold.ttf");
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: Quicksand;
+    src: url("/static/fonts/Quicksand-Medium.ttf");
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: Quicksand;
+    src: url("/static/fonts/Quicksand-Regular.ttf");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: Quicksand;
+    src: url("/static/fonts/Quicksand-Light.ttf");
+    font-weight: 300;
+}
+
+
+@font-face {
+    font-family: Inter;
+    src: url("/static/fonts/Inter-Black.ttf");
+    font-weight: 900;
+}
+
+
+@font-face {
+    font-family: Inter;
+    src: url("/static/fonts/Inter-ExtraBold.ttf");
+    font-weight: 800;
+}
+
+
+@font-face {
+    font-family: Inter;
+    src: url("/static/fonts/Inter-Bold.ttf");
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: Inter;
+    src: url("/static/fonts/Inter-SemiBold.ttf");
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: Inter;
+    src: url("/static/fonts/Inter-Medium.ttf");
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: Inter;
+    src: url("/static/fonts/Inter-Regular.ttf");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: Inter;
+    src: url("/static/fonts/Inter-Light.ttf");
+    font-weight: 300;
+}
+
+@font-face {
+    font-family: Inter;
+    src: url("/static/fonts/Inter-ExtraLight.ttf");
+    font-weight: 200;
+}
+
+@font-face {
+    font-family: Inter;
+    src: url("/static/fonts/Inter-Thin.ttf");
+    font-weight: 100;
+}
+
+/*Scrollbar*/
+/* Scroll bar stylings */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+    background: #ececec;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 5px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* Phone */
+.custom-phone .MuiInput-root::before {
+    content: unset;
+}
+
+.custom-phone svg {
+    width: 30px;
+}
+
+.MuiTablePagination-toolbar {
+    flex-wrap: wrap;
+}
+
+/*Remove Input Number Arrow*/
+@layer base {
+    input[type="number"]::-webkit-inner-spin-button,
+    input[type="number"]::-webkit-outer-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+    }
+}
